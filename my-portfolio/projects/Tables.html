@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Staff Table - Orange Theme</title>
+    <style>
+        :root {
+            --orange: #FF7A00;
+            --white: #FFFFFF;
+            --light-orange: #FFE5B4;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--light-orange);
+            margin: 30px;
+        }
+
+        table {
+            width: 90%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            background-color: var(--white);
+            border: 2px solid var(--orange);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        caption {
+            caption-side: top;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: var(--orange);
+            margin-bottom: 10px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--orange);
+            color: var(--white);
+        }
+
+        tr:nth-child(even) {
+            background-color: #fff3e0;
+        }
+
+        tr:hover {
+            background-color: #ffd699;
+        }
+
+        td {
+            border-bottom: 1px solid var(--orange);
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <caption>Hospital Staff Directory</caption>
+    <thead>
+        <tr>
+            <th>Doctor Name</th>
+            <th>Department</th>
+            <th>Specialization</th>
+            <th>Availability</th>
+            <th>Contact</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Dr. Sarah Johnson</td>
+            <td>Cardiology</td>
+            <td>Heart Diseases</td>
+            <td>Mon, Wed, Fri (9 AM - 3 PM)</td>
+            <td>s.johnson@hospital.com</td>
+        </tr>
+        <tr>
+            <td>Dr. Michael Lee</td>
+            <td>Neurology</td>
+            <td>Brain & Nerve Disorders</td>
+            <td>Tue, Thu (10 AM - 4 PM)</td>
+            <td>m.lee@hospital.com</td>
+        </tr>
+        <tr>
+            <td>Dr. Emily Davis</td>
+            <td>Pediatrics</td>
+            <td>Child Health</td>
+            <td>Mon - Fri (8 AM - 2 PM)</td>
+            <td>e.davis@hospital.com</td>
+        </tr>
+        <tr>
+            <td>Dr. Robert Wilson</td>
+            <td>Orthopedics</td>
+            <td>Bone & Joint Surgery</td>
+            <td>Wed, Fri (9 AM - 5 PM)</td>
+            <td>r.wilson@hospital.com</td>
+        </tr>
+        <tr>
+            <td>Dr. Anna Patel</td>
+            <td>Dermatology</td>
+            <td>Skin Disorders</td>
+            <td>Tue - Thu (11 AM - 6 PM)</td>
+            <td>a.patel@hospital.com</td>
+        </tr>
+        <tr>
+            <td>Dr. James Carter</td>
+            <td>Emergency</td>
+            <td>Trauma & Critical Care</td>
+            <td>24/7 On-call</td>
+            <td>j.carter@hospital.com</td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
+

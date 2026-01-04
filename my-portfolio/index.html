@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- SEO META TAGS -->
+<meta name="description" content="Sean Karicho is a frontend web developer creating modern, responsive, and visually engaging websites. View portfolio projects and contact details.">
+
+<meta name="keywords" content="Sean Karicho, Web Developer, Frontend Developer, Portfolio Website, HTML CSS JavaScript, Web Designer Kenya">
+
+<meta name="author" content="Sean Karicho">
+
+<meta name="robots" content="index, follow">
+
+
+<!-- Mobile & performance -->
+<meta name="theme-color" content="#FF7A00">
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sean Karicho — Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Sean's Portfolio</div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Mobile Menu Icon -->
+    <div class="menu-btn" id="menuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1 class="hero-title">Hi, I'm <span class="accent">Sean Karicho</span></h1>
+        <p class="hero-lead"><p class="hero-lead">
+  I help small businesses build professional websites that attract customers, build trust, and grow their brand online.
+</p>
+</p>
+        <div class="hero-contact-icons">
+  <a href="tel:+254729278078" aria-label="Call Sean">
+    <i class="fa-solid fa-phone"></i>
+  </a>
+
+  <a href="mailto:jonessean691@gmail.com" aria-label="Email Sean">
+    <i class="fa-solid fa-envelope"></i>
+  </a>
+
+  <a href="https://www.google.com/maps?q=Juja,+Kiambu,+Kenya"
+     target="_blank"
+     rel="noopener"
+     aria-label="Sean's Location">
+    <i class="fa-solid fa-location-dot"></i>
+  </a>
+</div>
+
+        <div class="hero-ctas"> 
+          <button class="btn ripple-btn btn-primary hero-glow" onclick="scrollToSection('skills')">
+  View My Work 
+</button>
+   
+
+        </div>
+      </div>
+      
+      <div class="profile-wrapper" aria-hidden="false">
+        <!-- animated pulsating waves -->
+        <div class="pulse pulse-yellow"></div>
+        <div class="pulse pulse-orange"></div>
+
+        <!-- rotating rings -->
+        <div class="profile-ring ring-outer"></div>
+        <div class="profile-ring ring-inner"></div>
+
+        <img src="images/myphoto.jpg" alt="Sean Karicho" class="profile-img">
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <br>
+    <!-- ABOUT -->
+    <section id="about" class="about section">
+      <div class="container about-inner">
+        <div class="about-photo">
+          <div class="about-photo-wrap">
+            <img src="images/myphoto.jpg" alt="Sean Karicho" class="about-img">
+            <div class="about-halo"></div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <h2 class="section-title">About Me</h2>
+          <p>I’m a frontend web developer focused on designing and building clean, modern, and conversion-focused websites for small businesses.
+
+I help businesses present their services clearly, look professional online, and make it easy for customers to contact them through mobile-friendly design, strong structure, and simple user experiences.
+
+My work combines visual design, responsiveness, and usability to ensure websites don’t just look good — they work effectively across all devices.</p>
+<h4>Based in Kenya, working with clients locally and remotely.</h4>
+<br>
+          <h3 class="subhead">Education</h3>
+          <div class="timeline">
+            <div class="timeline-item"><div class="dot"></div><strong style="color: orangered;">St. Mary’s Sportsview Academy</strong><span> — Primary (2010–2019)</span></div>
+            <div class="timeline-item"><div class="dot"></div><strong style="color: orangered;">Kahuho Uhuru Boys High School</strong><span> — Secondary (2020–2023)</span></div>
+            <div class="timeline-item"><div class="dot"></div><strong style="color: orangered;">Thika Technical Training Institute</strong><span> — Computer Science (2024–Present)</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <br>
+    <!-- SKILLS -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="grid cards-grid">
+          <article class="card skill-card">
+            <div class="card-icon">🎨</div>
+            <h3>Graphic Design</h3>
+            <p>Posters, event branding and visual layouts.</p>
+            <button class="btn ripple-btn btn-primary" data-project="graphicsModal">View More</button>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-icon">💻</div>
+            <h3>OS Installation</h3>
+            <p>Installed Windows & configured labs for students.</p>
+            <button class="btn ripple-btn btn-primary" data-project="osModal">View More</button>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-icon">🌐</div>
+            <h3>Networking</h3>
+            <p>IP addressing, topologies and troubleshooting.</p>
+            <button class="btn ripple-btn btn-primary" data-project="networkModal">View More</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <br>
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section">
+  <div class="container">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="grid cards-grid">
+
+      <!-- Landing Page project (FEATURED) -->
+      <article class="card project-card">
+        <div class="card-icon">🚀</div>
+        <h3>Business Website Landing Page</h3>
+        <p>
+          A conversion-focused landing page designed to help small businesses
+          present their services clearly and generate leads.
+        </p>
+
+        <a
+          href="landing-page"
+          target="_blank"
+          rel="noopener"
+          class="btn ripple-btn btn-primary"
+        >
+          View Live Project
+        </a>
+      </article>
+
+      <!-- Checkboxes -->
+      <article class="card project-card">
+        <div class="card-icon">☑️</div>
+        <h3>Interactive UI Components</h3>
+        <p>
+          Custom checkboxes and inputs demonstrating usability,
+          form control handling, and responsive behavior.
+        </p>
+        <button class="btn ripple-btn btn-primary" data-project="checkboxesModal">
+          View More
+        </button>
+      </article>
+
+      <!-- Forms -->
+      <article class="card project-card">
+        <div class="card-icon">📝</div>
+        <h3>Contact & Lead Forms</h3>
+        <p>
+          Clean and user-friendly forms designed to collect
+          customer information across all devices.
+        </p>
+        <button class="btn ripple-btn btn-primary" data-project="formsModal">
+          View More
+        </button>
+      </article>
+
+      <!-- Tables -->
+      <article class="card project-card">
+        <div class="card-icon">📊</div>
+        <h3>Business Data Layout</h3>
+        <p>
+          Structured layouts for displaying business data
+          with clarity, readability, and accessibility.
+        </p>
+        <button class="btn ripple-btn btn-primary" data-project="tablesModal">
+          View More
+        </button>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+    <br>
+    <!-- CONTACT -->
+    <section id="contact" class="contact section">
+      <canvas id="contactParticles"></canvas>
+
+      <div class="container contact-inner">
+        <h2 class="section-title">Contact Me</h2>
+<h2>Ready to grow your business online? Let’s talk.</h2>
+<p>Whether you need a professional website, a landing page, or improvements to an existing site, I can help you create an online presence that builds trust and brings in real customers.</p>
+   <br>
+<div class="contact-grid">
+          <div class="contact-left">
+            <a class="contact-item" href="tel:+254729278078"><i class="fa-solid fa-phone"></i><span>+254 729 278 078</span></a>
+            <a class="contact-item" href="https://wa.me/254729278078" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
+            <a class="contact-item" href="mailto:jonessean691@gmail.com"><i class="fa-solid fa-envelope"></i><span>jonessean691@gmail.com</span></a>
+            <a class="contact-item" href="https://www.facebook.com/sean.karicho" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i><span>Facebook</span></a>
+            <a class="contact-item" href="https://www.instagram.com/tanjrio.254" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+            <a class="contact-item" href="https://www.tiktok.com/SeanRealtor" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+           <a class="contact-item location"
+   href="https://www.google.com/maps?q=Juja,+Kiambu,+Kenya"
+   target="_blank"
+   rel="noopener">
+  <i class="fa-solid fa-location-dot"></i>
+  <span>Juja, Kiambu, Kenya</span>
+</a>
+
+
+            <div class="map-box">
+              <iframe src="https://www.google.com/maps?q=Juja,+Kiambu&output=embed" loading="lazy" title="Juja, Kiambu"></iframe>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('This demo form does not send — integrate Formspree/EmailJS to enable.');">
+              <input type="text" placeholder="Your Name" required>
+              <input type="email" placeholder="Your Email" required>
+              <textarea placeholder="Your Message" required></textarea>
+              <button class="btn ripple-btn btn-primary" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL (image OR HTML srcdoc) -->
+  <div id="previewModal" class="preview-modal" aria-hidden="true">
+  <div class="preview-content">
+
+    <button class="close-preview" aria-label="Close preview">&times;</button>
+    <h3 id="previewTitle"></h3>
+
+    <div id="previewImageWrap" class="preview-image-wrap" hidden>
+      <button id="prevSlide" class="slide-btn">&#10094;</button>
+      <img id="previewImage" src="" alt="Preview">
+      <button id="nextSlide" class="slide-btn">&#10095;</button>
+    </div>
+
+    <!-- ⭐ ADD THIS (iframe preview) ⭐ -->
+    <div id="previewIframeWrap" class="preview-iframe-wrap" hidden>
+      <iframe id="previewIframe" sandbox="allow-scripts allow-same-origin" title="Project preview"></iframe>
+    </div>
+
+  </div>
+</div>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Sean Ray Jones Karicho. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  
+</body>
+</html>

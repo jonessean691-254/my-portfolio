@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Website Landing Page</title>
+  <link rel="stylesheet" href="landing.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<p id="successMsg" class="success-msg"></p>
+  <section class="hero">
+  <div class="container hero-grid">
+
+    <!-- TEXT -->
+    <div class="hero-text">
+      <h1>
+  Websites That Help Small Businesses
+  Look Professional & Get More Customers
+</h1>
+<p>
+  I design clean, mobile-friendly business websites that build trust,
+  clearly explain your services, and make it easy for customers to contact you.
+</p>
+
+      <a href="#contact" class="btn">Get Started</a>
+    </div>
+
+    <!-- VISUAL -->
+      <div class="hero-visual showcase">
+  <img src="laptop.png" class="device active" alt="Desktop website preview">
+  <img src="tablet.png" class="device" alt="Tablet website preview">
+  <img src="phone.png" class="device" alt="Phone preview">
+</div>
+
+    </div>
+
+  </div>
+</section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="container">
+     <h2>Why Choose This Service?</h2>
+<p class="section-intro">
+  Built for clarity, trust, and real business results.
+</p>
+      <ul>
+        <li><strong>Professional design</strong> that builds trust</li>
+        <li>Mobile-friendly on all devices</li>
+        <li>Clear layout that explains your services</li>
+        <li>Easy contact options for customers</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="testimonials">
+  <div class="container">
+    <h2>What People Say</h2>
+    <p class="section-intro">
+      Feedback from people I’ve worked with while building and improving websites.
+    </p>
+
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <p>
+          “The website was clean, easy to use, and looked very professional.
+          Communication was clear and the process was smooth.”
+        </p>
+        <span>— Small Business Owner</span>
+      </div>
+
+      <div class="testimonial">
+        <p>
+          “I liked how the layout was simple and mobile-friendly.
+          It made the business look more trustworthy.”
+        </p>
+        <span>— Startup Founder</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- HOW IT WORKS -->
+  <section class="process">
+    <div class="container">
+      <h2>How It Works</h2>
+      <ol>
+        <li>Share your business details</li>
+        <li>I design and build your website</li>
+        <li>You receive a ready-to-use professional website</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="cta">
+    <div class="container">
+      <h2>Ready to Get Your Business Online?</h2>
+      <p>Let’s build a website that helps you attract real customers.</p>
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+  </section>
+
+  <p class="human-note">
+  Built with care by a passionate web developer focused on quality and clarity.
+</p>
+
+<section class="pricing">
+  <div class="container">
+    <h2>Simple Pricing</h2>
+    <p class="section-intro">
+      Clear pricing with no hidden costs. Pay once, own your website.
+    </p>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Starter Website</h3>
+        <p class="price">$150</p>
+        <ul>
+          <li>1–3 pages</li>
+          <li>Mobile-friendly design</li>
+          <li>Contact form / WhatsApp button</li>
+          <li>Basic SEO setup</li>
+        </ul>
+        <a href="#contact" class="btn">Get Started</a>
+      </div>
+
+      <div class="price-card featured">
+        <h3>Business Website</h3>
+        <p class="price">$300</p>
+        <ul>
+          <li>Up to 6 pages</li>
+          <li>Custom layout & sections</li>
+          <li>Mobile & tablet optimized</li>
+          <li>Contact & lead integration</li>
+        </ul>
+        <a href="#contact" class="btn">Most Popular</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+     <form id="whatsappForm">
+  <input type="text" id="name" placeholder="Your Name" required minlength="2">
+  <input type="email" id="email" placeholder="Your Email" required>
+  <textarea id="message" placeholder="Tell me about your business" required minlength="10"></textarea>
+
+  <p id="formError" class="form-error"></p>
+
+  <button type="submit">Send via WhatsApp</button>
+</form>
+
+    </div>
+  </section>
+
+  <script>
+  document.getElementById("whatsappForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+    const error = document.getElementById("formError");
+
+    if (name.length < 2) {
+      error.textContent = "Please enter your name.";
+      return;
+    }
+
+    if (!email.includes("@")) {
+      error.textContent = "Please enter a valid email address.";
+      return;
+    }
+
+    if (message.length < 10) {
+      error.textContent = "Please enter a message with at least 10 characters.";
+      return;
+    }
+
+    error.textContent = "";
+
+    const whatsappNumber = "254729378078"; 
+    const text = `Hello, my name is ${name}.
+Email: ${email}
+Message: ${message}`;
+
+    const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+    document.getElementById("successMsg").textContent =
+  "Redirecting you to WhatsApp...";
+window.open(url, "_blank");
+  });
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const devices = document.querySelectorAll(".showcase .device");
+    let index = 0;
+
+    if (devices.length === 0) return;
+
+    setInterval(() => {
+      devices[index].classList.remove("active");
+      index = (index + 1) % devices.length;
+      devices[index].classList.add("active");
+    }, 3500);
+  });
+</script>
+
+<a href="https://wa.me/254729378078" class="whatsapp-float" target="_blank">
+  💬
+</a>
+
+<script src="landing script.js"></script>
+</body>
+</html>
